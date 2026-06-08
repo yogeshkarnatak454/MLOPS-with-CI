@@ -5,7 +5,7 @@ st.title("Power calculator")
 st.write("enter a number to calculate its square,cube,and fifth power ")
 
 #  get user input
-n = st.number_input("Enter an integer",value = 5,step=1)
+n = st.number_input("Enter an integer",value = 6,step=2)
 #  calculate results
 
 square = n ** 2
