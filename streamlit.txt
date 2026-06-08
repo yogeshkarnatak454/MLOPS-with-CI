@@ -1,0 +1,1 @@
+for running the streamlit application run streamlit run filename okay
